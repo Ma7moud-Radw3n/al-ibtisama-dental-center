@@ -1,9 +1,9 @@
-# مركز الابتسامة للأسنان
+# Al Ibtisama Dental Center
 
-موقع مركز الابتسامة للأسنان للدكتور أحمد رضوان والدكتورة إيمان غازي.
+Website for Al Ibtisama Dental Center, featuring Dr. Ahmed Radwan and Dr. Iman Ghazi.
 
-الموقع المنشور: https://muse.ai/s/mrkz-lbtsm-ll-snn-yw6xaxixulxqr6xq/eo_VOvSxB7XZirMK38PmyhUvAHIi_K9iUJzj3fbqFoY
+Published website: https://muse.ai/s/mrkz-lbtsm-ll-snn-yw6xaxixulxqr6xq/eo_VOvSxB7XZirMK38PmyhUvAHIi_K9iUJzj3fbqFoY
 
-## التشغيل
+## Run locally
 
-افتح ملف `index.html` في المتصفح.
+Open `index.html` in your browser.
